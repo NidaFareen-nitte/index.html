@@ -1,0 +1,102 @@
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color:#227B95 ;
+  padding: 20px;
+}
+.portfolio {
+  max-width: 5000px;
+  margin: 10;
+  background-color:#78B7D0 ;
+  padding: 20px;
+  border-radius: 3px;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  background-color: #227B95;
+  height: 230px;
+}
+.profile {
+  text-align: center;
+}
+.profile-img {
+  width: 200px;   
+  height: 200px; 
+  border-radius: 50%; 
+  margin-bottom: 10px;
+}
+.contact {
+  text-align: right;
+}
+
+h2 {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.about {
+  line-height: 1;
+  margin: 0;
+}
+.about p{
+  margin-bottom: 0;
+  line-height: 1;
+  margin:0;
+  font-size: 18px;
+}
+
+h5 {
+  font-size: 18px;
+  margin: 0;
+  padding: 0;
+}
+
+h5 + p{
+  margin-top: 0;
+}
+
+table {
+  width: 50%;
+  margin-bottom: 20px;
+  border-collapse: collapse;
+}
+
+table th, table td {
+  border: 3px solid #227B95 ;
+  padding: 10px;
+  text-align: center;
+}
+
+table th {
+  background-color: #227B95;
+}
+
+.programming p{
+  margin-top: 0;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.footer p {
+  font-size: 14px;
+  color: #8e6363;
+}
+
+
+

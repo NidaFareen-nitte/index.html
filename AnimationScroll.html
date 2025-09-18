@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation Demo</title>
+
+    <style>
+
+        body{
+            font-family: 'Times New Roman', Times, serif;
+            padding:5%;
+            display: flex;
+            margin:10vh;
+            overflow: hidden;
+            font-size: 20px;
+            background-color: bisque;
+        }
+
+        .scrolltext{
+            position:absolute;
+            white-space: nowrap;
+            padding: 20%;
+            animation: scrollText 10s linear infinite;
+        }
+
+        .blinktext{
+
+            animation: blinkText 20s alternate infinite;
+        }
+
+        @keyframes scrollText {
+            0%{
+                transform: translateX(100%);
+            }
+            100%{
+                transform: translateX(-100%);
+            }  
+        }
+
+        @keyframes blinkText {
+            0%,100%{
+                opacity:1;
+            }
+            50%{
+                opacity:0;
+            }
+
+    </style>
+</head>
+<body>
+    <div class="scrolltext">
+        <h2 style="color: maroon;">This is a scrollable text moving from left to right</h2>
+    </div>
+    <div class="blinktext">
+        <h3 style="color:blue; font-style:italic">This is a blinking text that blinks at regular intervals</h3>
+    </div>
+
+</body>
+</html>
